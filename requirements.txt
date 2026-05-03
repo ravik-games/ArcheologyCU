@@ -1,0 +1,12 @@
+torch==2.10
+torchcodec==0.10
+torchvision==0.25
+torchaudio==2.10
+numpy==2.0.2
+pandas==2.2.3
+ydata-profiling==4.18.4
+plotly==6.7.0
+scikit-learn==1.8.0
+pyarrow==24.0.0
+bottleneck==1.6.0
+numexpr==2.14.1
